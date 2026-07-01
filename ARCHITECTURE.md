@@ -1,5 +1,11 @@
 # Architecture — Book of Goldragon
 
+## Direction
+
+Book of Goldragon is Li Goldragon's public autobiographical writing surface for personal experience notes that belong beside — but not inside — the Book of Sol doctrinal essay surface. Its authority is lived observation: what was seen, smelled, tasted, felt, chosen, repeated, or refused. It may cite and lean on the Book of Sol for context, vocabulary, and source trail, but the source of truth is the psyche's lived experience, not doctrine.
+
+Personal material enters only by explicit psyche authorization for public writing. Each new personal note requires the psyche's current words or a clear existing public-intent record. Prose stays short, direct, and embodied: it documents experience rather than giving medical advice.
+
 ## Role
 
 Book of Goldragon holds public first-person practice notes and autobiographical fragments by Li Goldragon.
