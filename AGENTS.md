@@ -2,7 +2,7 @@
 
 ## Scope
 
-Book of Goldragon is a public personal-experience writing repo. It is distinct from `/git/github.com/LiGoldragon/goldragon`, which is production cluster data.
+Book of Goldragon is a public personal-experience writing repo. It is distinct from the `goldragon` repository, which is production cluster data.
 
 ## Required Reading
 
