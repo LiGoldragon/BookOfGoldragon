@@ -32,3 +32,10 @@ Keep public personal writing faithful to the psyche's words. Do not invent incid
 ## Version Control
 
 Use `jj`. Commit with an inline message and push immediately.
+
+## Protos estate status
+
+Protos estate scope: out of scope
+Stack: not applicable
+Role: content
+This is scope metadata, not a stack.
